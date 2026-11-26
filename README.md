@@ -117,6 +117,10 @@ This website is a live project and we welcome contributions from the community! 
 
 We appreciate your support in making this website better!
 
+## Security
+
+read the security policy [here](./SECURITY.md).
+
 ## License
 
 This project is released under an [MIT License](./LICENSE)
